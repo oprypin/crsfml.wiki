@@ -1,3 +1,7 @@
+**CrSFML supports only Crystal from the repository (master). Latest release is not supported.**
+
+---
+
 If you're having problems making *CrSFML* work, the most likely cause is incorrectly installed dependencies. So first make sure that you can run the following C program:
 
 ```c
