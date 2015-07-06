@@ -18,8 +18,3 @@ LD_LIBRARY_PATH="$SFML_LIB:$CSFML_LIB" ./$F
 ```
 
 Use it like: `./run.sh program.cr`
-
-Windows
--------
-
-**Untested.** [Download CSFML](http://www.sfml-dev.org/download/csfml/) and put the DLLs in the folder with the executable. You probably don't need to also download SFML.
