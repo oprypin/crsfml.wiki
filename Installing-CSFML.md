@@ -18,3 +18,26 @@ LD_LIBRARY_PATH="$SFML_LIB:$CSFML_LIB" ./$F
 ```
 
 Use it like: `./run.sh program.cr`
+
+Mac OSX
+-------
+
+The easiest way to install CSFML on Mac OSX is through [Homebrew](http://brew.sh/) package manager:
+
+```bash
+# make sure brew is up to date
+brew update
+
+# install CSFML
+brew install csfml
+```
+
+If you don't want to use Homebrew, you can download the sources and compile by yourself, but you will need `wget`, `cmake` and `SFML`:
+
+```bash
+wget -c https://github.com/SFML/CSFML/archive/2.3.tar.gz
+tar -zxvf CSFML-2.3.tar.gz
+cd CSFML-2.3
+cmake . -DCMAKE_MODULE_PATH=/path/to/SFML/cmake/Modules/
+make install
+```
