@@ -32,12 +32,20 @@ brew update
 brew install csfml
 ```
 
-If you don't want to use Homebrew, you can download the sources and compile by yourself, but you will need `wget`, `cmake` and `SFML`:
+If you don't want to use Homebrew, you can download the sources and compile by yourself, but you must have `wget` and `cmake` installed:
 
 ```bash
+# installing SFML
+wget -c http://www.sfml-dev.org/files/SFML-2.3-sources.zip
+unzip SFML-2.3-sources.zip
+cd SFML-2.3
+cmake .
+make install
+
+# installing CSFML
 wget -c https://github.com/SFML/CSFML/archive/2.3.tar.gz
 tar -zxvf CSFML-2.3.tar.gz
 cd CSFML-2.3
-cmake . -DCMAKE_MODULE_PATH=/path/to/SFML/cmake/Modules/
+cmake . -DCMAKE_MODULE_PATH=/usr/share/SFML/cmake/Modules/
 make install
 ```
